@@ -1,6 +1,6 @@
 // File: Controller/Loginctrl.js
 
-const Teacher = require("../Model/teacherModel");
+const Teacher = require("../Model/teacherModel.js");
 const bcrypt = require('bcryptjs');
 const jwt = require("jsonwebtoken");
 const dotenv = require('dotenv');

@@ -1,9 +1,9 @@
-const Teacher = require("../Model/teacherModel");
-const ClassModel = require("../Model/classmodel");
-const Learner = require("../Model/learnermodel");
-const Subject = require("../Model/subjectmodel");
-const Task = require("../Model/taskmodel");
-const Marks = require("../Model/marksmodel"); 
+const Teacher = require("../Model/teacherModel.js");
+const ClassModel = require("../Model/classmodel.js");
+const Learner = require("../Model/learnermodel.js");
+const Subject = require("../Model/subjectmodel.js");
+const Task = require("../Model/taskmodel.js");
+const Marks = require("../Model/marksmodel.js"); 
 
 const TeacherDashboard = async (req, res) => {
   try {

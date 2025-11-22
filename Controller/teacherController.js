@@ -1,5 +1,5 @@
 const { get } = require("mongoose");
-const Teacher = require("../Model/teacherModel");
+const Teacher = require("../Model/teacherModel.js");
 const bcrypt = require("bcryptjs");
 
 // ===== Create Teacher =====

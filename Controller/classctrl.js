@@ -1,4 +1,4 @@
-const ClassModel = require('../Model/classmodel');
+const ClassModel = require('../Model/classmodel.js');
 
 // Create Class
 const createClass = async (req, res) => {

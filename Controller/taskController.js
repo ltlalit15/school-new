@@ -1,5 +1,5 @@
-const Task = require("../Model/taskmodel");
-const Marks= require("../Model/marksmodel");
+const Task = require("../Model/taskmodel.js");
+const Marks= require("../Model/marksmodel.js");
 
 
 const createTask = async (req, res) => {

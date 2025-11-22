@@ -1,6 +1,6 @@
-const Subject = require("../Model/subjectmodel");
-const ClassModel = require("../Model/classmodel"); // ⭐ NEW: import Class model
-const Teacher = require("../Model/teacherModel");
+const Subject = require("../Model/subjectmodel.js");
+const ClassModel = require("../Model/classmodel.js"); // ⭐ NEW: import Class model
+const Teacher = require("../Model/teacherModel.js");
 // Create Subject
 const createSubject = async (req, res) => {
   // const { phase, grade, subject } = req.body;

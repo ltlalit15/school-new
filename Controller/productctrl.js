@@ -1,5 +1,5 @@
-const Product = require("../Model/productmodel");
-const upload = require("../Middileware/Multer")
+const Product = require("../Model/productmodel.js");
+const upload = require("../Middileware/Multer.js")
 
 //create product
 const createproduct = async (req, res) => {

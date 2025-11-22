@@ -1,8 +1,8 @@
 // const classmodel = require('../Model/classmodel');
-const classmodel = require('../Model/classmodel');
+const classmodel = require('../Model/classmodel.js');
 // const ClassModel = require('../Model/classmodel');
-const Learner = require('../Model/learnermodel');
-const Subject = require('../Model/subjectmodel');
+const Learner = require('../Model/learnermodel.js');
+const Subject = require('../Model/subjectmodel.js');
 
 // Create Learner
 const createLearner = async (req, res) => {

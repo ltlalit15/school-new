@@ -1,8 +1,8 @@
-const Task = require("../Model/taskmodel");
-const Class = require("../Model/classModel");
-const Subject = require("../Model/subjectModel");
-const Learner = require("../Model/learnerModel");
-const Marks = require("../Model/marksmodel")
+const Task = require("../Model/taskmodel.js");
+const Class = require("../Model/classmodel.js");
+const Subject = require("../Model/subjectmodel.js");
+const Learner = require("../Model/learnermodel.js");
+const Marks = require("../Model/marksmodel.js")
 // exports.submitMarks = async (req, res) => {
 //   const { classId, subjectId, taskId } = req.params;
 //   const { marks,learnerId } = req.body;
